@@ -1,0 +1,9 @@
+Soal Kuis 2 DPBO C2 2025 Kur Baru
+
+Buatlah desain program komputer sederhana dengan bahasa pemrograman C++ (terdiri dari beberapa kelas, namun hanya dengan 1 main) yang memanfaatkan konsep kelas template buatan sendiri, STL, kelas friend, dan exception, jangan lupa membuat deskripsi desainnya dengan jelas pada file pdf. Pastikan program dapat dieksekusi dengan command prompt/console dengan compilas g++ main.cpp. Main harus meng-include semua kelas. 
+
+Isi dari data pada program dapat menggunakan hardcode. Penilaian adalah pada kemampuan mahasiswa mengimplementasikan dan menggunakan kelas template, STL, kelas friend, dan exception. 
+
+Tema yang diangkat adalah terkait Distribusi Produksi Bakso (misalkan ada penyedia bahan baku daging, penggiling adonan bakso, ada pembuat bakso, pencetak bakso dari adonan gilingan, penjual mesin pencetak bakso, penjual bakso yang bukan produksi bakso -- jadi ambil bakso lalu dijual, ada customer bakso, dll). Silakan didefinisikan rancangan terkait tema sehingga dapat memanfaatkan template buatan sendiri, STL, kelas friend, dan exception.
+
+Semua peraturan pada mata kuliah pemrograman tetap berlaku kecuali yang ditimpa peraturan di soal ini. Penjelasan desain dan implementasi kode program (tanpa .exe) yang sudah di-zip/rar dengan nama file zip/rar sama dengan subjek email dan dikirim ke email rosa.ariani@upi.edu dengan subjek Nama DPBO Kuis 2 Kelas contoh Rosa DPBO Kuis 2 C2 (dengan spasi, bukan underscore) dengan batas waktu pukul 13.45 waktu upi.edu. Setiap keterlambatan 1 menit akan mendapatkan diskon nilai 2 point.
